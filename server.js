@@ -88,4 +88,4 @@ wss.on("connection",ws=>{
   });
   ws.on("close",()=>{removeClient(c);clients.delete(c)});
 });
-server.listen(PORT,()=>console.log(`VoiceRoom v2 listening on ${PORT}`));
+server.listen(PORT, "0.0.0.0", ()=>console.log(`VoiceRoom v2 listening on ${PORT}`));
